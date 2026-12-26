@@ -21,11 +21,7 @@ Este projeto foi construído utilizando as tecnologias mais modernas do ecossist
 
 ## 📸 Screenshots
 
-<div style="display: flex; flex-direction: row; gap: 10px;">
-  <img src="#" alt="Tela Inicial" width="200" />
-  <img src="#" alt="Histórico" width="200" />
-  <img src="#" alt="Nova Venda" width="200" />
-</div>
+> Screenshots do aplicativo em breve.
 
 ---
 
@@ -90,10 +86,10 @@ Para gerar o arquivo instalável (`.apk` ou `.aab`) para a Google Play Store:
 
 ## 🔗 Projetos Relacionados
 
-* **[Versão Web (Desktop)](https://github.com/gabrielmco/FiadoApp-mobile)**: Repositório original focado em navegadores desktop.
+* **[Versão Web (Desktop)](https://github.com/gabrielmco/FiadoApp-web)**: Repositório original focado em navegadores desktop.
 
 ---
 
 ## 📝 Licença
 
-Este projeto está sob a licença MIT. Sinta-se à vontade para contribuir!
+Projeto de portfólio (licença ainda não definida).
